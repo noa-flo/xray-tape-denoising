@@ -1,0 +1,135 @@
+where,quantity,report,recomputed,source,ok
+Table I,"noisy, Full",-8.09,-8.088741067989542,stage1/results.csv,True
+Table I,"noisy, < fc",-3.35,-3.3464651939774366,stage1/results.csv,True
+Table I,"noisy, fc–2fc",-26.67,-26.665197565070606,stage1/results.csv,True
+Table I,"noisy, 2fc–4fc",-43.62,-43.62034145296047,stage1/results.csv,True
+Table I,"noisy, > 4fc",-54.99,-54.99309726177681,stage1/results.csv,True
+Table I,"hx, Full",16.49,16.487103896922797,stage1/results.csv,True
+Table I,"hx, < fc",19.29,19.291596599580323,stage1/results.csv,True
+Table I,"hx, fc–2fc",1.61,1.6116494508334958,stage1/results.csv,True
+Table I,"hx, 2fc–4fc",3.41,3.414462147141437,stage1/results.csv,True
+Table I,"hx, > 4fc",1.44,1.4366732307881451,stage1/results.csv,True
+Table I,"aufr33, Full",5.34,5.3428731862315155,stage1/results.csv,True
+Table I,"aufr33, < fc",5.84,5.83589345054476,stage1/results.csv,True
+Table I,"aufr33, fc–2fc",-24.62,-24.617126928314654,stage1/results.csv,True
+Table I,"aufr33, 2fc–4fc",-43.35,-43.34806171422663,stage1/results.csv,True
+Table I,"aufr33, > 4fc",-51.86,-51.86489643520056,stage1/results.csv,True
+Table I,"ft1, Full",6.69,6.692862648245386,stage1/results.csv,True
+Table I,"ft1, < fc",7.3,7.299794047468922,stage1/results.csv,True
+Table I,"ft1, fc–2fc",-20.22,-20.222749478360146,stage1/results.csv,True
+Table I,"ft1, 2fc–4fc",-48.34,-48.34060144360403,stage1/results.csv,True
+Table I,"ft1, > 4fc",-53.28,-53.284519813761676,stage1/results.csv,True
+Table I,"ft2, Full",7.14,7.14083059440841,stage1/results.csv,True
+Table I,"ft2, < fc",7.67,7.665613884850557,stage1/results.csv,True
+Table I,"ft2, fc–2fc",-17.86,-17.86129219368924,stage1/results.csv,True
+Table I,"ft2, 2fc–4fc",-46.86,-46.85595640240029,stage1/results.csv,True
+Table I,"ft2, > 4fc",-52.14,-52.143569698944376,stage1/results.csv,True
+Table II,"ft1, Full",6.69,6.69,stage2/table2.csv,True
+Table II,"ft1, < fc",7.3,7.3,stage2/table2.csv,True
+Table II,"ft1, fc–2fc",-20.22,-20.22,stage2/table2.csv,True
+Table II,"ft1, 2fc–4fc",-48.34,-48.34,stage2/table2.csv,True
+Table II,"ft1, > 4fc",-53.27,-53.27,stage2/table2.csv,True
+Table II,"ft1, LSD full",14.32,14.32,stage2/table2.csv,True
+Table II,"ft1, LSD > fc",13.63,13.63,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), Full",6.82,6.82,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), < fc",7.43,7.43,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), fc–2fc",-22.34,-22.34,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), 2fc–4fc",-48.17,-48.17,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), > 4fc",-50.52,-50.52,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), LSD full",9.2,9.2,stage2/table2.csv,True
+Table II,"ft1 → Apollo (released → ft1), LSD > fc",9.03,9.03,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), Full",7.07,7.07,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), < fc",7.66,7.66,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), fc–2fc",-19.45,-19.45,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), 2fc–4fc",-48.9,-48.9,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), > 4fc",-54.74,-54.74,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), LSD full",13.59,13.59,stage2/table2.csv,True
+Table II,"ft1 → Apollo (h*x), LSD > fc",13.18,13.18,stage2/table2.csv,True
+Table II,"ft2, Full",7.14,7.14,stage2/table2.csv,True
+Table II,"ft2, < fc",7.67,7.67,stage2/table2.csv,True
+Table II,"ft2, fc–2fc",-17.86,-17.86,stage2/table2.csv,True
+Table II,"ft2, 2fc–4fc",-46.84,-46.84,stage2/table2.csv,True
+Table II,"ft2, > 4fc",-52.14,-52.14,stage2/table2.csv,True
+Table II,"ft2, LSD full",13.88,13.88,stage2/table2.csv,True
+Table II,"ft2, LSD > fc",13.44,13.44,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), Full",6.94,6.94,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), < fc",7.53,7.53,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), fc–2fc",-20.07,-20.07,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), 2fc–4fc",-48.37,-48.37,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), > 4fc",-51.63,-51.63,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), LSD full",9.17,9.17,stage2/table2.csv,True
+Table II,"ft2 → Apollo (released → ft2), LSD > fc",9.13,9.13,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), Full",6.33,6.33,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), < fc",6.98,6.98,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), fc–2fc",-20.24,-20.24,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), 2fc–4fc",-48.26,-48.26,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), > 4fc",-53.32,-53.32,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), LSD full",13.03,13.03,stage2/table2.csv,True
+Table II,"ft2 → Apollo (h*x), LSD > fc",12.51,12.51,stage2/table2.csv,True
+Table II,"h * x, Full",16.49,16.49,stage2/table2.csv,True
+Table II,"h * x, < fc",19.29,19.29,stage2/table2.csv,True
+Table II,"h * x, fc–2fc",1.61,1.61,stage2/table2.csv,True
+Table II,"h * x, 2fc–4fc",3.41,3.41,stage2/table2.csv,True
+Table II,"h * x, > 4fc",1.44,1.44,stage2/table2.csv,True
+Table II,"h * x, LSD full",8.22,8.22,stage2/table2.csv,True
+Table II,"h * x, LSD > fc",8.92,8.92,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), Full",29.82,29.82,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), < fc",37.79,37.79,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), fc–2fc",19.7,19.7,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), 2fc–4fc",13.14,13.14,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), > 4fc",1.55,1.55,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), LSD full",2.12,2.12,stage2/table2.csv,True
+Table II,"h * x → Apollo (h*x), LSD > fc",2.27,2.27,stage2/table2.csv,True
+Table II,"ft1, Full (per clip)",6.69,6.692836398221415,stage2/results.csv,True
+Table II,"ft1, LSD full (per clip)",14.32,14.317890190719496,stage2/results.csv,True
+Table II,"ft1, LSD > fc (per clip)",13.63,13.629721682676285,stage2/results.csv,True
+Table II,"ft2, Full (per clip)",7.14,7.140859046437315,stage2/results.csv,True
+Table II,"ft2, LSD full (per clip)",13.88,13.87512940044923,stage2/results.csv,True
+Table II,"ft2, LSD > fc (per clip)",13.44,13.441047630218844,stage2/results.csv,True
+Table II,"h * x, Full (per clip)",16.49,16.487103898627723,stage2/results.csv,True
+Table II,"h * x, LSD full (per clip)",8.22,8.216713883839489,stage2/results.csv,True
+Table II,"h * x, LSD > fc (per clip)",8.92,8.921947458925269,stage2/results.csv,True
+Table II,"ft1 → Apollo (h*x), Full (per clip, h*x-init file)",7.07,7.073000693353502,stage2/apollo_hxinit_results.csv,True
+Table II,"ft1 → Apollo (h*x), LSD full (per clip, h*x-init file)",13.59,13.594434361919527,stage2/apollo_hxinit_results.csv,True
+Table II,"ft1 → Apollo (h*x), LSD > fc (per clip, h*x-init file)",13.18,13.183070719676204,stage2/apollo_hxinit_results.csv,True
+Table II,"ft2 → Apollo (h*x), Full (per clip, h*x-init file)",6.33,6.3308001494330295,stage2/apollo_hxinit_results.csv,True
+Table II,"ft2 → Apollo (h*x), LSD full (per clip, h*x-init file)",13.03,13.027368452240331,stage2/apollo_hxinit_results.csv,True
+Table II,"ft2 → Apollo (h*x), LSD > fc (per clip, h*x-init file)",12.51,12.509674052555656,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft1 → Apollo (h*x → ft1), Full (per clip, h*x-init file)",6.79,6.786554596263576,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft1 → Apollo (h*x → ft1), LSD full (per clip, h*x-init file)",9.23,9.230488848350728,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft1 → Apollo (h*x → ft1), LSD > fc (per clip, h*x-init file)",9.06,9.061375224376336,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft2 → Apollo (h*x → ft2), Full (per clip, h*x-init file)",6.77,6.767610912402173,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft2 → Apollo (h*x → ft2), LSD full (per clip, h*x-init file)",9.29,9.290095347494455,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft2 → Apollo (h*x → ft2), LSD > fc (per clip, h*x-init file)",9.17,9.165061404824677,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft2 → Apollo v2 (released → ft2), Full (per clip, h*x-init file)",6.83,6.827432468718683,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft2 → Apollo v2 (released → ft2), LSD full (per clip, h*x-init file)",9.13,9.130752197301103,stage2/apollo_hxinit_results.csv,True
+Other variants,"ft2 → Apollo v2 (released → ft2), LSD > fc (per clip, h*x-init file)",8.98,8.975356906742233,stage2/apollo_hxinit_results.csv,True
+Table II,"h * x → Apollo (h*x), Full (per clip, h*x-init file)",29.82,29.82279252889066,stage2/apollo_hxinit_results.csv,True
+Table II,"h * x → Apollo (h*x), LSD full (per clip, h*x-init file)",2.12,2.1198940487851994,stage2/apollo_hxinit_results.csv,True
+Table II,"h * x → Apollo (h*x), LSD > fc (per clip, h*x-init file)",2.27,2.274306969815014,stage2/apollo_hxinit_results.csv,True
+Table II,"ft1 → Apollo (released → ft1), Full (per clip)",6.82,6.821790454865569,stage2/results.csv,True
+Table II,"ft1 → Apollo (released → ft1), LSD full (per clip)",9.2,9.20220482890744,stage2/results.csv,True
+Table II,"ft1 → Apollo (released → ft1), LSD > fc (per clip)",9.03,9.02515657494492,stage2/results.csv,True
+Table II,"ft2 → Apollo (released → ft2), Full (per clip)",6.94,6.939886401132161,stage2/results.csv,True
+Table II,"ft2 → Apollo (released → ft2), LSD full (per clip)",9.17,9.165340522068874,stage2/results.csv,True
+Table II,"ft2 → Apollo (released → ft2), LSD > fc (per clip)",9.13,9.127011125665266,stage2/results.csv,True
+Abstract / I,noisy input SI-SDR (median),-8.1,-8.088741067989542,stage1/results.csv,True
+Abstract / I,noisy input LSD (mean),40.6,40.57904104800551,stage1/noisy_lsd.csv,True
+Abstract / I,final SI-SDR,7.07,7.07,stage2/table2.csv,True
+Abstract / I,final LSD,13.59,13.59,stage2/table2.csv,True
+II-C,step 1 SI-SDR on the training tracks (mean over the clips of vs_x.csv),7.51,7.514465380761746,step1/vs_x.csv (mean),True
+II-C,step 1 SI-SDR on the test tracks,7.32,7.318755181383764,step1/vs_x.csv (mean),True
+II-C,stage 1 restores up to about 5.5 kHz = 2 fc,5500.0,6214.799999999999,stage1/results.csv (median fc),True
+III-A,aufr33 SI-SDR (median),5.34,5.3428731862315155,stage1/results.csv,True
+III-A,ft1 SI-SDR (median),6.69,6.692862648245386,stage1/results.csv,True
+III-B,"Apollo after fine-tuning, with ft1",6.82,6.821790454865569,stage2/results.csv,True
+III-B,"Apollo after fine-tuning, with ft2",6.94,6.939886401132161,stage2/results.csv,True
+III-B,"Apollo before fine-tuning, with ft1",3.45,3.4522092264348183,stage2/results.csv,True
+III-B,"Apollo before fine-tuning, with ft2",3.9,3.8990611363472274,stage2/results.csv,True
+III-B,Apollo_hx with ft1,7.07,7.07,stage2/table2.csv,True
+IV,ft1 → Apollo_hx LSD full / above fc,13.59,13.59,stage2/table2.csv,True
+IV,ft1 → Apollo_hx LSD above fc,13.18,13.18,stage2/table2.csv,True
+IV,ft2 SI-SDR,7.14,7.14,stage2/table2.csv,True
+IV,ft2 LSD full,13.88,13.88,stage2/table2.csv,True
+IV,ft2 LSD above fc,13.44,13.44,stage2/table2.csv,True
+V,SI-SDR of the final model,7.07,7.07,stage2/table2.csv,True

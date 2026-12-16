@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+logs/
+# downloaded or cloned at first use (xdenoise/melband.py, xdenoise/apollo.py, slurm/setup.sh)
+third_party/
+external/
+weights/aufr33/
+weights/apollo_released/
+# too big for git (100 MB): xdenoise/download_weights.py
+weights/ft1.pt
+weights/ft2.pt
+*.ckpt
+*.part
+# never in this repository: confidential emulation code and its data
+data/
+weights/A2SB/
+weights/bs_roformer_sw/
+*.pth
+*.bin
+weights/ft2_paqm/

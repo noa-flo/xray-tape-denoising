@@ -1,0 +1,4 @@
+# MSST evaluation of ft1 (SI-SDR against h*x), summary lines of the logs
+# Kuma: ~/ml_p2_checkpoints/ft1/eval_train/{train,valid}.log (job 5327889)
+train: Instr dry si_sdr: 7.5444 (Std: 4.0555)
+valid: Instr dry si_sdr: 7.1977 (Std: 5.6406)

@@ -1,0 +1,65 @@
+{
+ "repo": "epfl-xray-tape-ml-p2/xray-tape-denoising-models",
+ "repo_type": "model",
+ "files": {
+  "ft1.pt": {
+   "description": "Mel-Band RoFormer fine-tuned on (x', h*x): step 1 of the final pipeline",
+   "size_mb": 913,
+   "sha256": "cdad2398cda81aea89b6fae2317fc4dd3784c18ec9f62cb98cf0170eca96252a",
+   "source_checkpoint": "model_mel_band_roformer_ep_49_si_sdr_7.1977.ckpt"
+  },
+  "ft2.pt": {
+   "description": "Mel-Band RoFormer fine-tuned on (x', x): compared with ft1 in Table I",
+   "size_mb": 913,
+   "sha256": "e39695115eb38251e2ff881859c225323af9b32c5e21188aa2b05e7981ddb4cc",
+   "source_checkpoint": "model_mel_band_roformer_ep_45_si_sdr_6.5545.ckpt"
+  },
+  "apollo_hx/best_model.pth": {
+   "description": "Apollo_hx: step 2 of the final pipeline",
+   "size": 66502815,
+   "sha256": "51da206a85543dfa6ec35c647dd9bee395504a8c66006f80e4636060864fed5d"
+  },
+  "apollo_ft1/best_model.pth": {
+   "description": "Apollo fine-tuned on (ft1's output, x): Apollo ft1, `Apollo_rel` after ft1",
+   "size_mb": 67,
+   "sha256": "64475ec3acb61308be9bf36d3c3e5aa77ece0688de09b87a9dbeb6c196aae826",
+   "optional": true
+  },
+  "apollo_ft2/best_model.pth": {
+   "description": "Apollo fine-tuned on (ft2's output, x): Apollo ft2, `Apollo_rel` after ft2",
+   "size_mb": 67,
+   "sha256": "2cb623534813bd934d37db1487d765e93d6484a4085d276ae16519e09144cb31",
+   "optional": true
+  },
+  "ft1_visqol.ckpt": {
+   "description": "ft1 fine-tuned again with ViSQOL in the loss (checkpoint chosen by PAQM; training checkpoint with its optimizer)",
+   "size_mb": 2739,
+   "sha256": "fc2f35b7f1fc4aef8278c0861014c25d9a4650b2f7f57ff975e2459e774e542e",
+   "optional": true
+  },
+  "ft2_visqol.ckpt": {
+   "description": "ft2 fine-tuned again with ViSQOL in the loss (checkpoint chosen by PAQM; training checkpoint with its optimizer)",
+   "size_mb": 2740,
+   "sha256": "e5e331210b09d0b553909f59ebeda227ac9f317e809070aed48826c682740f3e",
+   "optional": true
+  },
+  "apollo_ft2_visqol/best_model.pth": {
+   "description": "Apollo after ft2 fine-tuned with ViSQOL in the loss",
+   "size_mb": 67,
+   "sha256": "1467c9810b6599e3710cb5996ec7152191f271cf93f7a5df7b3f64dc4cdbd3cb",
+   "optional": true
+  },
+  "a2sb_ft2/A2SB_twosplit_0.0_0.5_ft2.ckpt": {
+   "description": "A2SB fine-tuned on (ft2's output, x), first half of the diffusion (NVIDIA license: non-commercial research only)",
+   "size_mb": 2262,
+   "sha256": "a70e669bdabde6dcc2ea7e0ae7613e799d3717718f95045dfc13ef3bc3cce1d8",
+   "optional": true
+  },
+  "a2sb_ft2/A2SB_twosplit_0.5_1.0_ft2.ckpt": {
+   "description": "A2SB fine-tuned on (ft2's output, x), second half of the diffusion (NVIDIA license: non-commercial research only)",
+   "size_mb": 2262,
+   "sha256": "4b87589d2796e10c44928a2911b677531c13aacdd138163463a0e80c1ca6f46a",
+   "optional": true
+  }
+ }
+}

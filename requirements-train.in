@@ -1,0 +1,14 @@
+# Only to fine-tune the models (GPU cluster): ZFTurbo's train.py needs these, on top of requirements.in (see slurm/setup.sh).
+audiomentations
+auraloss
+filelock>=3.12
+ml-collections
+packaging
+pedalboard
+pope-pytorch
+requests
+torch-l1-snr>=0.1.2
+torch-log-wmse>=0.3.1
+wandb
+# perceptual loss (slurm/train_perceptual.sbatch): torchpaqm is installed with `uv pip install --no-deps torchpaqm`
+visqol-python

@@ -1,0 +1,22 @@
+# Direct dependencies of inference, grades and the main notebook (Python >= 3.12). requirements.txt is made from this file with uv
+# (see README, "Reproduce"). torch and torchaudio are not here: they are installed first, with the build that matches the GPU.
+numpy>=2.0
+scipy>=1.18
+pandas>=2.2
+matplotlib>=3.9
+librosa>=0.11
+soundfile>=0.13
+einops>=0.8
+rotary-embedding-torch>=0.9
+beartype>=0.23
+pyyaml>=6.0
+huggingface-hub>=1.0
+omegaconf>=2.3
+lightning>=2.5
+jupyterlab>=4.2
+ipykernel>=6.29
+nbformat>=5.10
+jinja2>=3.1
+# data preparation (xdenoise/prepare_audio.py, xdenoise/fetch_hf_audio.py)
+tqdm>=4.66
+pyarrow>=15
