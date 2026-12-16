@@ -40,14 +40,14 @@ def _download(url, path):
     return path
 
 
-def fetch():
-    """Code, config and aufr33's weights, downloaded if missing. Returns (config path, aufr33 weights path)."""
+def fetch(weights=True):
+    """Code, config and (if `weights`) aufr33's weights, downloaded if missing. Returns (config path, aufr33 weights path or None)."""
     for f in CODE_FILES:
         _download(f"{REPO.replace('github.com', 'raw.githubusercontent.com')}/{COMMIT}/{f}", CODE / f)
     for d in ("models", "models/bs_roformer"):
         (CODE / d / "__init__.py").touch()
     return (_download(f"{RELEASE}/{CONFIG}", WEIGHTS / "aufr33" / CONFIG),
-            _download(f"{RELEASE}/{AUFR33}", WEIGHTS / "aufr33" / AUFR33))
+            _download(f"{RELEASE}/{AUFR33}", WEIGHTS / "aufr33" / AUFR33) if weights else None)
 
 
 def _state(path):
@@ -62,7 +62,7 @@ def _state(path):
 
 def load(name="aufr33", device=None):
     """The model `name` ("aufr33", "ft1", "ft2", or a path to weights) in eval mode on `device`. Returns (model, chunk)."""
-    config_path, aufr33 = fetch()
+    config_path, aufr33 = fetch(weights=name == "aufr33")   # ft1 and ft2 do not need aufr33's checkpoint
     config = yaml.load(config_path.read_text(), Loader=yaml.FullLoader)  # FullLoader: the config holds a python tuple
     if str(CODE) not in sys.path:
         sys.path.insert(0, str(CODE))

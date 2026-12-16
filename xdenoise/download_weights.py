@@ -1,7 +1,8 @@
 """Downloads our fine-tuned weights from our public Hugging Face repo of weights (too big for git): `weights/manifest.json` lists them.
 
     python -m xdenoise.download_weights            # weights/ft1.pt, weights/ft2.pt, weights/apollo_hx/best_model.pth
-    python -m xdenoise.download_weights --all      # also the other models of the report (Apollo ft1, ft2, v2, perceptual variants, ...)
+    python -m xdenoise.download_weights --all      # also the other models of the report (Apollo ft1, ft2, perceptual variants, ...)
+    python -m xdenoise.download_weights apollo_hx/best_model.pth      # only the files named
 
 aufr33's denoiser and Apollo's released weights (the starting points of our fine-tunings) come from their authors and
 are downloaded on first use (melband.fetch, apollo.released_weights).
@@ -22,15 +23,18 @@ def sha256(path):
     return h.hexdigest()
 
 
-def main():
+def main(argv=None):
     import argparse
     from huggingface_hub import hf_hub_download
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--all", action="store_true", help="also the models marked optional in the manifest")
-    args = ap.parse_args()
+    ap.add_argument("files", nargs="*", help="only these files of the manifest (default: the three of the final pipeline)")
+    args = ap.parse_args(argv)
     m = json.loads(MANIFEST.read_text())
     for name, info in m["files"].items():
-        if info.get("optional") and not args.all:
+        if args.files and name not in args.files:
+            continue
+        if not args.files and info.get("optional") and not args.all:
             continue
         path = ROOT / "weights" / name
         if path.exists() and (not info.get("sha256") or sha256(path) == info["sha256"]):

@@ -137,8 +137,7 @@ Splits are made by track (`group`): the segments of one track are never in diffe
 
 ## What we tested here
 
-`xdenoise.metrics` and `xdenoise.beam` reproduce the stored grades of `results/`. aufr33's model and
-`apollo_hx` reproduce the stored outputs of the examples. `blend.py` was run on the example. `ft1`, `ft2`, the training scripts, `xdenoise.pairs`, `a2sb.py` and `stems.py` (adapted from the project's working repository, compiled but not re-run here) need TEP's data and a GPU cluster and were not re-run from this layout: they are the code that
+`xdenoise.metrics` and `xdenoise.beam` reproduce the stored grades of `results/`. The last section of `main.ipynb` runs `ft1` and `apollo_hx` again on the example and scores them against the stored clips. `blend.py` was run on the example. `ft1`, `ft2`, the training scripts, `xdenoise.pairs`, `a2sb.py` and `stems.py` (adapted from the project's working repository, compiled but not re-run here) need TEP's data and a GPU cluster and were not re-run from this layout: they are the code that
 trained the models, moved and cleaned up.
 
 ## Sources and citations
