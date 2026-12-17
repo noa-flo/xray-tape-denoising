@@ -12,6 +12,8 @@ beam `h` (a low-pass filter, -3 dB at about 3.8 kHz and -30 dB at 20 kHz) plus w
 **Start with [`main.ipynb`](main.ipynb)**: it goes through the report (model, data, tables, figures, listening examples) and
 lets one listen to every model on an example.
 
+**Listening to the examples.** GitHub does not show the audio players of a notebook. To listen, either download the repository and open the main notebook (the clips are in `results/examples/`), or watch the video: we uploaded a YouTube video containing a sample going through each model we built: https://www.youtube.com/watch?v=25vZbSbkmFw
+
 ## What is, and is not, in this repository
 
 | | In the repository | Not in the repository |
@@ -88,7 +90,7 @@ Total 23 472 clips, 65.2 h. UNAGI is private; the example clip of this repositor
 cluster, with the code of our working project (it needs TEP's pairs and a GPU). The 500 test clips are 100 per dataset, tracks never trained on,
 graded against the clean clip `x` (simulated data, not real readouts). `results/stage2/apollo_hxinit_results.csv` adds more Apollo variants (14 methods),
 `noisy_lsd.csv` the LSD of the noisy input, `step1/` the evaluation of step 1 on train/valid/test tracks. `main.ipynb` explains the columns.
-We uploaded a YouTube video containing a sample going through each model we built : https://www.youtube.com/watch?v=25vZbSbkmFw
+We uploaded a YouTube video containing a sample going through each model we built : https://www.youtube.com/watch?v=25vZbSbkmFw.
 
 
 ## Reproduce
