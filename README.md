@@ -1,4 +1,4 @@
-# X-ray readout of magnetic tape: denoising and high-frequency reconstruction
+# Denoising and bandwidth extension of audio signals recovered from magnetic tape using X-rays
 
 EPFL CS-433 Machine Learning, Project 2 (ML for Science, with the Paul Scherrer Institute).
 Team: Timael Andrié, Paul Begel, Noa Floret.
