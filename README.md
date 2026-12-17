@@ -88,6 +88,8 @@ Total 23 472 clips, 65.2 h. UNAGI is private; the example clip of this repositor
 cluster, with the code of our working project (it needs TEP's pairs and a GPU). The 500 test clips are 100 per dataset, tracks never trained on,
 graded against the clean clip `x` (simulated data, not real readouts). `results/stage2/apollo_hxinit_results.csv` adds more Apollo variants (14 methods),
 `noisy_lsd.csv` the LSD of the noisy input, `step1/` the evaluation of step 1 on train/valid/test tracks. `main.ipynb` explains the columns.
+We uploaded a YouTube video containing a sample going through each model we built : https://www.youtube.com/watch?v=25vZbSbkmFw
+
 
 ## Reproduce
 
